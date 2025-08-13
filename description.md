@@ -24,7 +24,7 @@ dst.
 ```
 
 ## Problem Background
-Saya sebagai seorang data analyst yang bekerja di BMW, memperhatikan catatan penjualan mobil BMW dari tahun 2010 sampai 2024. Data ini mencakup spesifikasi mobil yang dijual (jenis bahan bakar, jenis mesin, harga, dan lainnya), data pelanggan (rentang umur, tingkat pendapatan, dan lainnya), dan volume penjualan. Saya ditugaskan untuk mencari cara untuk meningkatkan hasil penjualan mobil.
+Saya sebagai seorang data analyst yang bekerja di BMW, memperhatikan catatan penjualan mobil BMW dari tahun 2010 sampai 2024. Data ini mencakup spesifikasi mobil yang dijual (jenis bahan bakar, jenis mesin, harga, dan lainnya) dan volume menjualan. Saya ditugaskan untuk mencari cara untuk meningkatkan hasil penjualan mobil.
 
 ### SMART
 - Specific: Meningkatkan penjualan mobil.
@@ -94,7 +94,7 @@ Project ini mengenai analisa data sehingga metode yang dipakai adalah Visualisas
 Pandas dipakai untuk manipulasi dan analisis data dalam bentuk tabel, kolom, dan baris. NumPy untuk perhitungan numerik dan manipulasi array/matriks secara efisien. Scipy stats untuk perhitungan statistik lanjutan dan distribusi probabilitas. f_oneway untuk membantu menghitung menggunakan inferensial one-way ANOVA. Matplotlib pyplot untuk membuat visualisasi data statis (grafik 2D). Matplotlib ticker FuncFormatter untuk mengatur format angka di sumbu (axis) grafik Matplotlib. Seaborn untuk membuat visualisasi data yang estetis dan informatif dengan style yang bagus. sklearn.linear_model LinearRegression untuk membangun model regresi linier. sklearn.metrics r2_score untuk menghitung R-squared (koefisien determinasi)
 
 ## Reference
-`Bagian ini berisi link pendukung seperti referensi, dashboard, atau deployment`
+
 
 ---
 
