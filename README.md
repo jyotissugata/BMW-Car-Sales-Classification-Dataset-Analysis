@@ -1,27 +1,20 @@
 # BMW Car Sales Classification Dataset Analysis
 
 ## Repository Outline
-P0M1_jyotis_sugata.ipynb 
+notebook.ipynb 
 Python Notebook ini adalah tempat dimana data di olah dan di analisis data
 
-P0M1_jyotis_sugata_dataset_original.csv
+dataset_original.csv
 Data asli yang di download dari kaggle
 
-P0M1_jyotis_sugata_dataset.csv
+dataset.csv
 Data yang telah ditambahkan beberapa kategori tambahan untuk mempermudah analisa
 
 description.md
 Penjelasan dari project ini
 
-P0M1_jyotis_sugata.twb
+tabeau.twb
 File save tabeau disimpan disini untuk mempermudah update analisa jika diperlukan
-
-Contoh:
-```
-1. README.md - Penjelasan gambaran umum project
-2. notebook.ipynb - Notebook yang berisi pengolahan data dengan python
-dst.
-```
 
 ## Problem Background
 Saya sebagai seorang data analyst yang bekerja di BMW, memperhatikan catatan penjualan mobil BMW dari tahun 2010 sampai 2024. Data ini mencakup spesifikasi mobil yang dijual (jenis bahan bakar, jenis mesin, harga, dan lainnya) dan volume menjualan. Saya ditugaskan untuk mencari cara untuk meningkatkan hasil penjualan mobil.
